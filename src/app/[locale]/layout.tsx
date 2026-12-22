@@ -7,6 +7,7 @@ import { AttributionCapture } from "@/components/AttributionCapture";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
 import { JsonLd } from "@/components/JsonLd";
 import { ThemeProvider } from "@/components/ThemeProvider";
+import { SmoothScroll } from "@/components/motion/SmoothScroll";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/json-ld";
 import { routing, type Locale } from "@/i18n/routing";
 
@@ -113,6 +114,7 @@ export default async function LocaleLayout({
         <GoogleAnalytics />
         <NextIntlClientProvider>
           <ThemeProvider attribute="class" defaultTheme="light" enableSystem={false}>
+            <SmoothScroll />
             <AttributionCapture />
             <JsonLd
               data={organizationJsonLd(tJsonLd("organizationDescription"), locale)}

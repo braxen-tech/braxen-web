@@ -14,6 +14,7 @@ import {
   X,
   Check,
 } from "lucide-react";
+import { ScrollProgress } from "@/components/motion/ScrollProgress";
 import { useLocale, useTranslations } from "next-intl";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 import { siteHeaderClass, siteHeaderInnerClass } from "@/lib/site-header";
@@ -501,6 +502,7 @@ export function ClinicasPage() {
   const locale = useLocale();
   return (
     <main className="relative">
+      <ScrollProgress />
       <Nav />
       <Hero />
       <StatsBand />

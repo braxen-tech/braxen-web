@@ -99,24 +99,30 @@
   },
   "home": {
     "metadata": {
-      "title": "Braxen Tech — Engenharia de negócios para empresas que querem escalar",
-      "description": "Ajudamos empresas a crescer sem multiplicar complexidade operacional. Automação, inteligência e sistemas sob medida. Resposta em 24h.",
-      "ogDescription": "Engenharia de negócios para empresas que precisam escalar sem multiplicar complexidade. Resposta em 24h.",
+      "title": "Braxen Tech | Agentes de IA e software sob medida",
+      "description": "Automatizamos o atendimento, construímos sistemas sob medida e montamos squads de tecnologia. Primeira entrega em 2 a 4 semanas. Fale com a Braxen.",
+      "ogDescription": "Agentes de IA, software sob medida e Tech Squads para empresas que querem escalar sem aumentar a complexidade. Resposta em até 24h.",
       "ogImageAlt": "Braxen Tech"
     },
     "nav": {
-      "industries": "Indústrias",
+      "solutions": "Soluções",
+      "process": "Como funciona",
       "cases": "Cases",
       "faq": "FAQ",
       "contact": "Contato",
-      "cta": "Quero meu tempo de volta"
+      "cta": "Falar com a Braxen"
     },
     "hero": {
-      "headlineLead": "Sua empresa cresce.",
-      "headlineEm": "Seu dia, não.",
-      "subtitle": "A Braxen constrói agentes de IA, sistemas e times de tecnologia que tiram o trabalho repetitivo das suas mãos. Você ganha horas para vender, decidir e viver.",
-      "primaryCta": "Quero meu tempo de volta",
-      "seal": "Resposta em 24h · no ar em semanas"
+      "eyebrow": "Engenharia de negócios · IA · Software",
+      "lines": [
+        "Tecnologia que devolve",
+        "tempo ao seu negócio."
+      ],
+      "subtitle": "Agentes de IA, software sob medida e squads de tecnologia que eliminam o trabalho repetitivo e destravam o crescimento. Primeira entrega em 2 a 4 semanas.",
+      "primaryCta": "Solicitar diagnóstico",
+      "secondaryCta": "Ver cases",
+      "seal": "Resposta em até 24h",
+      "scroll": "Role para explorar"
     },
     "logoCloud": {
       "titleLead": "Nosso time já construiu tecnologia para",
@@ -124,36 +130,49 @@
       "titleTail": "."
     },
     "productShowcase": {
-      "headingLead": "A gente assume o repetitivo.",
-      "headingEm": "Você assume o que importa.",
+      "eyebrow": "Soluções",
+      "headingLead": "Uma frente para cada gargalo.",
+      "headingEm": "Um parceiro para todas.",
       "headingTail": "",
-      "description": "Criamos a tecnologia certa para o seu gargalo: um agente, um sistema ou um time. Você não precisa entender de tecnologia, só de onde perde tempo.",
-      "tabs": {
-        "cto": "CTO",
-        "headComercial": "Head Comercial",
-        "ceo": "CEO",
-        "headProduto": "Head de Produto"
-      },
+      "description": "Você não precisa saber qual tecnologia escolher. Conte onde a operação perde tempo e indicamos o caminho mais curto.",
       "products": {
         "aiAgents": {
           "name": "Agentes de IA",
-          "description": "Agentes que atendem, qualificam e vendem — no WhatsApp, Instagram e chat. No ar em semanas.",
-          "cta": "Explorar",
-          "mockupLabel": "Agentes de IA em ação",
-          "href": "/pt/ai-agents"
+          "tagline": "Atendimento que qualifica, vende e agenda.",
+          "description": "Agentes no WhatsApp, Instagram e chat que respondem na hora, qualificam leads e agendam, integrados ao seu CRM.",
+          "bullets": [
+            "Atendimento 24h em WhatsApp, Instagram e chat",
+            "Qualificação e agendamento automáticos",
+            "Integração com CRM, ERP e agenda"
+          ],
+          "cta": "Conhecer agentes de IA",
+          "mockupLabel": "Agente de IA em atendimento",
+          "href": "/ai-agents"
         },
         "techSquads": {
           "name": "Tech Squads",
-          "description": "Engenheiros, designers e PMs que viram parte do seu time. Sem processo seletivo, sem ramp-up.",
-          "cta": "Explorar",
-          "mockupLabel": "Tech Squads em ação",
-          "href": "/pt/tech-squads"
+          "tagline": "Um time de tecnologia pronto para começar.",
+          "description": "Engenheiros, designers e PMs que entram no seu time sem processo seletivo e sem ramp-up.",
+          "bullets": [
+            "Profissionais dedicados ao seu roadmap",
+            "Sem recrutamento, sem ramp-up",
+            "Cresça ou reduza o squad conforme a demanda"
+          ],
+          "cta": "Conhecer Tech Squads",
+          "mockupLabel": "Squad dedicado",
+          "href": "/tech-squads"
         },
         "software": {
           "name": "Software sob medida",
-          "description": "Sistemas construídos para o seu processo — dashboards, CRMs, integrações e automações.",
-          "cta": "Explorar",
-          "mockupLabel": "Software sob medida",
+          "tagline": "Sistemas desenhados para o seu processo.",
+          "description": "Dashboards, CRMs, ERPs e integrações construídos em volta da sua operação, não de um template.",
+          "bullets": [
+            "Sistemas desenhados para o seu fluxo",
+            "Integração com as ferramentas que você já usa",
+            "Entrega por projeto, com escopo claro"
+          ],
+          "cta": "Falar sobre meu projeto",
+          "mockupLabel": "Painel de operação",
           "href": "#contato"
         }
       }
@@ -213,28 +232,29 @@
       "href": "#cases"
     },
     "faq": {
-      "headingLead": "Suas perguntas",
-      "headingEm": "respondidas",
+      "eyebrow": "FAQ",
+      "headingLead": "Perguntas",
+      "headingEm": "frequentes",
       "items": [
         {
           "q": "Quanto tempo leva para ir ao ar?",
           "a": "A primeira versão costuma rodar em 2 a 4 semanas, dependendo da complexidade. Projetos mais enxutos podem ir ao ar em dias."
         },
         {
+          "q": "Quanto custa?",
+          "a": "Depende do escopo. Agentes de IA têm setup + mensalidade, Tech Squads são mensais por profissional e software sob medida é por projeto. Enviamos uma proposta em até 24h depois do diagnóstico."
+        },
+        {
           "q": "Preciso trocar meus sistemas atuais?",
-          "a": "Não. Integramos ao que você já usa — CRM, ERP, ferramentas de comunicação. Trabalhamos com o que faz sentido."
+          "a": "Não. Integramos ao que você já usa: CRM, ERP e ferramentas de comunicação. Trocamos apenas o que não faz mais sentido."
         },
         {
           "q": "Vocês fazem só automação ou também software?",
           "a": "As duas coisas. Agentes de IA, automações, dashboards, CRMs sob medida, integrações e times dedicados (Tech Squads)."
         },
         {
-          "q": "Como funciona o modelo comercial?",
-          "a": "Depende do escopo. Agentes de IA têm setup + mensal. Tech Squads são mensais por profissional. Software sob medida é por projeto."
-        },
-        {
           "q": "E se eu precisar escalar depois?",
-          "a": "Nosso modelo é flexível. Você pode adicionar agentes, aumentar o squad ou expandir o escopo quando precisar."
+          "a": "O modelo é flexível. Você pode adicionar agentes, aumentar o squad ou ampliar o escopo quando precisar."
         },
         {
           "q": "Tem suporte depois que vai ao ar?",
@@ -243,71 +263,83 @@
       ]
     },
     "insights": {
-      "headingLead": "Conheça nossas",
-      "headingEm": "entregas",
-      "viewAll": "Ver todos",
+      "eyebrow": "Cases",
+      "headingLead": "Projetos que já estão",
+      "headingEm": "no ar",
+      "viewAll": "Quero um resultado assim",
+      "viewAllHref": "#contato",
       "items": [
         {
-          "category": "Ecossistema Digital",
-          "title": "Projeto Grupo Lima",
+          "category": "Ecossistema digital",
+          "title": "Grupo Lima",
           "href": "/cases/grupo-lima",
           "image": "/cases/grupo-lima.webp"
         },
         {
-          "category": "Plataforma de Recorrência",
+          "category": "Plataforma de recorrência",
           "title": "Plano de Assinatura",
           "href": "/cases/plano-assinatura",
           "image": "/cases/plano-assinatura.webp"
         },
         {
-          "category": "Experiência Premium",
-          "title": "Projeto Arboreto",
+          "category": "Experiência premium",
+          "title": "Arboreto",
           "href": "/cases/arboreto",
           "image": "/cases/arboreto.webp"
         },
         {
-          "category": "Conversão & Performance",
-          "title": "Projeto CPF sem Pendência",
+          "category": "Conversão e performance",
+          "title": "CPF sem Pendência",
           "href": "/cases/cpf-sem-pendencia",
           "image": "/cases/cpf-sem-pendencia.webp"
         }
       ]
     },
     "rolesIndustries": {
-      "headingLead": "Nossas",
-      "headingEm": "indústrias",
-      "roles": [
-        "CTO",
-        "Head Comercial",
-        "CEO",
-        "Head de Produto",
-        "COO",
-        "Head de Operações"
-      ],
-      "industries": [
+      "eyebrow": "Setores",
+      "headingLead": "Setores em que a gente",
+      "headingEm": "já entregou",
+      "rowA": [
         "Saúde",
-        "Finanças",
+        "Finanças e Banking",
         "Imobiliário",
         "E-commerce",
         "Telecom",
         "Educação",
         "Automotivo",
-        "SaaS"
+        "SaaS",
+        "Entretenimento e Mídia"
+      ],
+      "rowB": [
+        "Telecom",
+        "Educação",
+        "Automotivo",
+        "SaaS",
+        "Entretenimento e Mídia",
+        "Saúde",
+        "Finanças e Banking",
+        "Imobiliário",
+        "E-commerce"
       ]
     },
     "closingCta": {
-      "headingLead": "Braxen.",
-      "headingEm": "Tempo para o que importa",
-      "headingTail": ".",
-      "headingEm2": "",
-      "cta": "Quero meu tempo de volta"
+      "eyebrow": "Próximo passo",
+      "lines": [
+        "Vamos descobrir onde",
+        "a sua operação perde tempo."
+      ],
+      "cta": "Solicitar diagnóstico",
+      "note": "Resposta em até 24h. Sem compromisso."
     },
     "contactStrip": {
-      "headingLead": "Onde o seu",
-      "headingEm": "tempo",
-      "headingTail": "está indo?",
+      "headingLead": "Receba um diagnóstico",
+      "headingEm": "da sua operação",
+      "headingTail": "",
       "placeholder": "seu@email.com",
-      "submit": "Quero meu diagnóstico"
+      "submit": "Solicitar diagnóstico",
+      "microcopy": "Respondemos em até 24h. Usamos seu e-mail apenas para este contato.",
+      "sent": "Recebido. Falamos com você em até 24h.",
+      "error": "Não foi possível enviar. Tente novamente."
     },
     "footer": {
       "cities": {
@@ -455,7 +487,7 @@
     "leadership": {
       "titleLead": "Quem cuida do seu",
       "titleEm": "tempo",
-      "description": "Os fundadores da Braxen já lideraram tecnologia em empresas de alto crescimento. Agora, aplicam essa experiência para devolver horas ao seu dia.",
+      "description": "Quatro sócios-fundadores que trabalham direto no seu projeto: produto, vendas e engenharia na mesma mesa.",
       "prev": "Perfil anterior",
       "next": "Próximo perfil",
       "members": [
@@ -520,14 +552,58 @@
       "titleLead": "Vamos",
       "titleEm": "conversar",
       "description": "Conte o desafio. Retornamos em até 24 horas com análise técnica e próximos passos."
+    },
+    "proof": {
+      "items": [
+        {
+          "prefix": "",
+          "count": 24,
+          "suffix": "h",
+          "label": "para responder ao seu contato"
+        },
+        {
+          "prefix": "2–",
+          "count": 4,
+          "suffix": " semanas",
+          "label": "até a primeira versão no ar"
+        },
+        {
+          "prefix": "",
+          "count": 3,
+          "suffix": " frentes",
+          "label": "agentes de IA, software e squads em um só parceiro"
+        }
+      ]
+    },
+    "manifesto": {
+      "label": "O problema",
+      "text": "Cada tarefa manual é *crescimento* que a sua empresa deixa na mesa. A Braxen mapeia onde a operação trava e coloca no ar a *tecnologia certa* — agente, sistema ou time — em *semanas*, não em trimestres."
+    },
+    "process": {
+      "eyebrow": "Como funciona",
+      "title": "Do gargalo ao go-live em três etapas.",
+      "steps": [
+        {
+          "title": "Diagnóstico",
+          "text": "Mapeamos onde a operação trava e quanto isso custa. Você recebe uma proposta em até 24h."
+        },
+        {
+          "title": "Construção",
+          "text": "Desenhamos, construímos e colocamos no ar a primeira versão em 2 a 4 semanas."
+        },
+        {
+          "title": "Evolução",
+          "text": "Monitoramos, ajustamos e expandimos conforme o negócio cresce. A operação não fica sozinha depois do go-live."
+        }
+      ]
     }
   },
   "clinicas": {
     "metadata": {
-      "title": "Atendimento Omnichannel para Clínicas",
-      "description": "Automação de atendimento para clínicas e consultórios. WhatsApp, e-mail, Telegram, SMS e chat no site unificados no Chatwoot com agente de IA e agendamento. Proposta em 24h.",
-      "ogTitle": "Atendimento Omnichannel para Clínicas — Braxen",
-      "ogDescription": "WhatsApp, e-mail, chat e SMS em uma inbox. Agente de IA com agenda integrada e handoff para a recepção. Proposta em 24h.",
+      "title": "Automação de atendimento para clínicas",
+      "description": "WhatsApp, e-mail e chat em uma só caixa de entrada, com agente de IA, agenda integrada e transferência para a recepção. Proposta em até 24h.",
+      "ogTitle": "Automação de atendimento para clínicas",
+      "ogDescription": "WhatsApp, e-mail e chat em uma só caixa de entrada, com agente de IA, agenda integrada e transferência para a recepção. Proposta em até 24h.",
       "ogImageAlt": "Atendimento omnichannel para clínicas — Braxen"
     },
     "nav": {
@@ -539,9 +615,9 @@
     },
     "hero": {
       "eyebrow": "WhatsApp IA + CRM",
-      "title": "Aumente sua capacidade de atendimento reduzindo drasticamente os custos operacionais.",
-      "subtitle": "A revolução no atendimento automatizado e gestão inteligente de conversas para escalar o faturamento da sua empresa.",
-      "primaryCta": "Tenho interesse",
+      "title": "Atenda mais pacientes e agende no automático, sem aumentar a equipe.",
+      "subtitle": "WhatsApp, e-mail e chat em uma só caixa de entrada, com um agente de IA que responde, agenda e passa para a recepção quando precisa.",
+      "primaryCta": "Solicitar proposta",
       "imageAlt": "Médica sorrindo, de jaleco e estetoscópio"
     },
     "stats": {
@@ -657,15 +733,15 @@
   },
   "atendimentoIa": {
     "metadata": {
-      "title": "Agentes de IA Omnichannel + CRM Integrado",
-      "description": "Agentes de IA no WhatsApp, Telegram, e-mail e chat no site. CRM integrado, agendamentos, vendas e integração com suas APIs. Proposta em 24h.",
-      "ogTitle": "Agentes de IA Omnichannel + CRM Integrado — Braxen",
-      "ogDescription": "Agentes de IA que atendem em todos os canais com CRM integrado. Agenda, vendas na conversa e integração com suas APIs. Proposta em 24h.",
+      "title": "Agentes de IA para WhatsApp e CRM integrado",
+      "description": "Agentes de IA que atendem, qualificam e agendam no WhatsApp, e-mail e chat, integrados ao seu CRM. Primeira versão em 2 a 4 semanas. Peça uma proposta.",
+      "ogTitle": "Agentes de IA para WhatsApp e CRM integrado",
+      "ogDescription": "Agentes de IA que atendem, qualificam e agendam no WhatsApp, e-mail e chat, integrados ao seu CRM. Primeira versão em 2 a 4 semanas. Peça uma proposta.",
       "ogImageAlt": "Agentes de IA omnichannel — Braxen"
     },
     "nav": {
       "ctaShort": "Falar",
-      "cta": "Quero meus agentes"
+      "cta": "Solicitar proposta"
     },
     "sticky": {
       "cta": "Quero meus agentes"
@@ -680,7 +756,7 @@
         "escalável"
       ],
       "subtitle": "Agentes de IA com CRM integrado. Qualificação 24/7, vendas na conversa e integração com suas APIs.",
-      "primaryCta": "Quero meus agentes",
+      "primaryCta": "Solicitar proposta",
       "secondaryCta": "Ver como funciona"
     },
     "problem": {
@@ -782,10 +858,10 @@
   },
   "techSquads": {
     "metadata": {
-      "title": "Tech Squads — Times de Tecnologia Sob Medida",
-      "description": "Squads completos de desenvolvimento, produto, dados e IA integrados ao seu time. Profissionais seniores, gestão técnica ativa e flexibilidade total. Monte seu squad com a Braxen.",
-      "ogTitle": "Tech Squads — Times de Tecnologia Sob Medida — Braxen",
-      "ogDescription": "Squads de desenvolvimento, produto, dados e IA integrados ao seu time. Sem inflar estrutura, sem meses de recrutamento.",
+      "title": "Tech Squads: times de tecnologia sob demanda",
+      "description": "Squads de desenvolvimento, produto, dados e IA integrados ao seu time, sem meses de recrutamento. Proposta em até 24h. Monte seu squad com a Braxen.",
+      "ogTitle": "Tech Squads: times de tecnologia sob demanda",
+      "ogDescription": "Squads de desenvolvimento, produto, dados e IA integrados ao seu time, sem meses de recrutamento. Proposta em até 24h. Monte seu squad com a Braxen.",
       "ogImageAlt": "Tech Squads — Braxen"
     },
     "nav": {

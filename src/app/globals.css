@@ -82,6 +82,7 @@
   --destructive: #ef4444;
   --accent-gold: #c5a44e;
   --accent-gold-hover: #b8963f;
+  --accent-gold-text: #8a6a14;
   --sidebar-ring: #d4d4d8;
   --sidebar-accent: #f4f4f5;
   --sidebar-border: #e4e4e7;
@@ -100,6 +101,7 @@
 
 .dark {
   color-scheme: dark;
+  --accent-gold-text: #d9bc6a;
   --card: #0a0a0a;
   --ring: #52525b;
   --input: #27272a;
@@ -139,8 +141,26 @@
     border-color: var(--color-border);
   }
   html {
-    scroll-behavior: smooth;
     overflow-x: clip;
+  }
+  /* Lenis */
+  html.lenis,
+  html.lenis body {
+    height: auto;
+  }
+  .lenis.lenis-smooth {
+    scroll-behavior: auto !important;
+  }
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+  .lenis.lenis-stopped {
+    overflow: clip;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
   }
   body {
     overflow-x: clip;
