@@ -1,8 +1,9 @@
 "use client";
 
-import { useState, useEffect, useMemo } from "react";
+import { useState, useEffect, useMemo, useRef } from "react";
 import { motion } from "framer-motion";
 import { MoveRight } from "lucide-react";
+import { gsap } from "@/lib/gsap";
 
 export type AnimatedHeroProps = {
   id?: string;
@@ -40,25 +41,44 @@ export function AnimatedHero({
     return () => clearTimeout(timeoutId);
   }, [titleNumber, titles.length]);
 
+  const root = useRef<HTMLElement>(null);
+
+  // Content drifts up and fades as the hero scrolls away (skipped for reduced motion).
+  useEffect(() => {
+    const section = root.current;
+    if (!section) return;
+    const mm = gsap.matchMedia();
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
+      gsap.to("[data-hero-inner]", {
+        yPercent: -10,
+        opacity: 0.15,
+        ease: "none",
+        scrollTrigger: { trigger: section, start: "top top", end: "bottom top", scrub: true },
+      });
+    });
+    return () => mm.revert();
+  }, []);
+
   return (
     <section
+      ref={root}
       id={id}
-      className="relative w-full bg-background bg-grain pt-28 pb-16 md:flex md:min-h-[85vh] md:items-center md:pt-32 md:pb-24"
+      className="relative w-full bg-background bg-grain pt-28 pb-16 md:flex md:min-h-[90vh] md:items-center md:pt-32 md:pb-24"
     >
-      <div className="mx-auto w-full max-w-7xl px-6 md:px-10">
+      <div data-hero-inner className="mx-auto w-full max-w-7xl px-6 md:px-10">
         <div className="mx-auto flex max-w-3xl flex-col items-center gap-6 text-center md:gap-8">
           <motion.h1
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.15 }}
-            className="font-sans text-[2rem] leading-[1.05] tracking-tight sm:text-4xl md:text-6xl lg:text-7xl"
+            className="font-serif text-[2.25rem] font-normal leading-[1.05] tracking-[-0.02em] sm:text-5xl md:text-6xl lg:text-7xl"
           >
             <span className="text-foreground">{staticTitle}</span>
             <span className="relative mt-1 flex h-[1.1em] w-full justify-center overflow-hidden md:mt-2">
               {titles.map((title, index) => (
                 <motion.span
                   key={title}
-                  className="absolute font-sans text-foreground"
+                  className="absolute font-serif italic text-[var(--accent-gold-text)]"
                   initial={{ opacity: 0, y: "-100%" }}
                   transition={{ type: "spring", stiffness: 50 }}
                   animate={

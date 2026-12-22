@@ -21,9 +21,10 @@ export function ZenarateNav() {
   }, []);
 
   const links = [
-    { label: t("industries"), href: "#industrias" },
+    { label: t("solutions"), href: `${base}#solucoes` },
+    { label: t("process"), href: `${base}#como-funciona` },
     { label: t("cases"), href: `${base}#cases` },
-    { label: t("contact"), href: `${base}#contato` },
+    { label: t("faq"), href: `${base}#faq` },
   ];
 
   return (
@@ -84,6 +85,7 @@ export function ZenarateNav() {
               : "bg-white/95 text-[var(--foreground)] shadow-lg shadow-black/5"
           )}
           aria-label="Menu"
+          aria-expanded={open}
         >
           {open ? <X className="size-5" /> : <Menu className="size-5" />}
         </button>

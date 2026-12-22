@@ -1,35 +1,45 @@
 "use client";
 
+import { useTranslations } from "next-intl";
 import { ZenarateNav } from "@/components/zenarate/ZenarateNav";
-import { HeroSection } from "@/components/zenarate/HeroSection";
-import { LogoOrbit } from "@/components/zenarate/LogoOrbit";
-import { ProductShowcase } from "@/components/zenarate/ProductShowcase";
-import { HighlightBanner } from "@/components/zenarate/HighlightBanner";
-
-import { InsightsGrid } from "@/components/zenarate/InsightsGrid";
-import { RolesIndustries } from "@/components/zenarate/RolesIndustries";
-import { Leadership } from "@/components/Leadership";
-import { ClosingCta } from "@/components/zenarate/ClosingCta";
-import { ContactStrip } from "@/components/zenarate/ContactStrip";
 import { ZenarateFooter } from "@/components/zenarate/ZenarateFooter";
+import { LogoOrbit } from "@/components/zenarate/LogoOrbit";
+import { Leadership } from "@/components/Leadership";
+import { JsonLd } from "@/components/JsonLd";
+import { faqPageJsonLd } from "@/lib/json-ld";
+import { Hero } from "@/components/home/Hero";
+import { ProofBar } from "@/components/home/ProofBar";
+import { Manifesto } from "@/components/home/Manifesto";
+import { Solutions } from "@/components/home/Solutions";
+import { Process } from "@/components/home/Process";
+import { Cases } from "@/components/home/Cases";
+import { Industries } from "@/components/home/Industries";
+import { Faq } from "@/components/home/Faq";
+import { ClosingCta } from "@/components/home/ClosingCta";
+import { ContactStrip } from "@/components/home/ContactStrip";
 
 export function HomePage() {
+  const t = useTranslations("home.faq");
+  const faqItems: { q: string; a: string }[] = t.raw("items");
+
   return (
     <>
+      <JsonLd data={faqPageJsonLd(faqItems)} />
       <ZenarateNav />
-      <HeroSection />
-      <LogoOrbit />
-      <RolesIndustries />
-      <ProductShowcase />
-      <Leadership />
-      <HighlightBanner />
-      <section id="cases">
-        <InsightsGrid />
-      </section>
-      <ClosingCta ctaHref="#contato" />
-      <section id="contato">
+      <main>
+        <Hero />
+        <ProofBar />
+        <LogoOrbit />
+        <Manifesto />
+        <Solutions />
+        <Process />
+        <Cases />
+        <Industries />
+        <Leadership />
+        <Faq />
+        <ClosingCta />
         <ContactStrip />
-      </section>
+      </main>
       <ZenarateFooter />
     </>
   );

@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import { MoveRight } from "lucide-react";
+import { ScrollProgress } from "@/components/motion/ScrollProgress";
 import { useLocale, useTranslations } from "next-intl";
 import { AnimatedHero } from "@/components/AnimatedHero";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
@@ -144,10 +145,10 @@ function ProblemSolution() {
           title={
             <>
               {t("titleLead")}{" "}
-              <em className="italic text-muted-foreground">{t("titleEm")}</em>.
+              <em className="italic text-[var(--accent-gold-text)]">{t("titleEm")}</em>.
             </>
           }
-          titleClassName="font-sans text-3xl md:text-5xl"
+          titleClassName="font-serif text-3xl md:text-5xl"
         />
 
         <div className="grid lg:grid-cols-2 gap-px bg-border">
@@ -208,10 +209,10 @@ function FAQ() {
           title={
             <>
               {t("titleLead")}{" "}
-              <em className="italic text-muted-foreground">{t("titleEm")}</em>.
+              <em className="italic text-[var(--accent-gold-text)]">{t("titleEm")}</em>.
             </>
           }
-          titleClassName="font-sans text-3xl md:text-5xl"
+          titleClassName="font-serif text-3xl md:text-5xl"
         />
 
         <StaggerChildren className="divide-y divide-border">
@@ -260,11 +261,11 @@ function Contact() {
           title={
             <>
               {t("titleLead")}{" "}
-              <em className="italic text-muted-foreground">{t("titleEm")}</em>
+              <em className="italic text-[var(--accent-gold-text)]">{t("titleEm")}</em>
             </>
           }
           description={t("description")}
-          titleClassName="font-sans text-4xl leading-[0.95] mb-0"
+          titleClassName="font-serif text-4xl leading-[0.95] mb-0"
           descriptionClassName="text-base md:text-lg max-w-lg mx-auto mt-6 max-w-none"
         />
         <ScrollReveal>
@@ -295,6 +296,7 @@ export function AtendimentoIaPage() {
 
   return (
     <main className="relative">
+      <ScrollProgress />
       <Nav />
       <AnimatedHero
         staticTitle={tHero("staticTitle")}
@@ -318,7 +320,7 @@ export function AtendimentoIaPage() {
         title={
           <>
             {tProcess("titleLead")}{" "}
-            <em className="italic text-muted-foreground">
+            <em className="italic text-[var(--accent-gold-text)]">
               {tProcess("titleEm")}
             </em>
             .

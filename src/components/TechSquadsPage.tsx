@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
+import { ScrollProgress } from "@/components/motion/ScrollProgress";
 import { useLocale, useTranslations } from "next-intl";
 import { AnimatedHero } from "@/components/AnimatedHero";
 import { LanguageSwitcher } from "@/components/LanguageSwitcher";
@@ -68,7 +69,7 @@ function Nav() {
             <span className="inline-block size-2 rounded-full bg-primary" />
             Braxen
           </a>
-          <nav className="hidden md:flex items-center gap-10 text-xs tracking-[0.25em] uppercase">
+          <nav className="hidden lg:flex items-center gap-8 whitespace-nowrap text-xs tracking-[0.2em] uppercase">
             {links.map((l) => (
               <a
                 key={l.href}
@@ -90,7 +91,7 @@ function Nav() {
             </a>
             <button
               onClick={() => setMenuOpen(!menuOpen)}
-              className="md:hidden flex flex-col gap-1.5 p-1 cursor-pointer"
+              className="lg:hidden flex flex-col gap-1.5 p-1 cursor-pointer"
               aria-label={tCommon("menu")}
             >
               <span
@@ -182,13 +183,13 @@ function Challenges() {
           title={
             <>
               {t("titleLead")}{" "}
-              <em className="italic text-muted-foreground">
+              <em className="italic text-[var(--accent-gold-text)]">
                 {t("titleEm")}
               </em>
               .
             </>
           }
-          titleClassName="font-sans text-3xl md:text-5xl"
+          titleClassName="font-serif text-3xl md:text-5xl"
         />
 
         <StaggerChildren className="grid md:grid-cols-2 lg:grid-cols-3 gap-px bg-border">
@@ -232,10 +233,10 @@ function HowItWorks() {
           title={
             <>
               {t("titleLead")}{" "}
-              <em className="italic text-muted-foreground">{t("titleEm")}</em>.
+              <em className="italic text-[var(--accent-gold-text)]">{t("titleEm")}</em>.
             </>
           }
-          titleClassName="font-sans text-3xl md:text-5xl"
+          titleClassName="font-serif text-3xl md:text-5xl"
         />
 
         <StaggerChildren className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -278,7 +279,7 @@ function Differentials() {
         <ScrollReveal className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
           <h2 className="font-sans text-2xl md:text-4xl">
             {t("titleLead")}{" "}
-            <em className="italic text-muted-foreground">{t("titleEm")}</em>.
+            <em className="italic text-[var(--accent-gold-text)]">{t("titleEm")}</em>.
           </h2>
           <p className="text-muted-foreground max-w-sm">{t("subtitle")}</p>
         </ScrollReveal>
@@ -326,10 +327,10 @@ function Profiles() {
           title={
             <>
               {t("titleLead")}{" "}
-              <em className="italic text-muted-foreground">{t("titleEm")}</em>.
+              <em className="italic text-[var(--accent-gold-text)]">{t("titleEm")}</em>.
             </>
           }
-          titleClassName="font-sans text-3xl md:text-5xl"
+          titleClassName="font-serif text-3xl md:text-5xl"
         />
 
         <StaggerChildren className="grid md:grid-cols-3 gap-px bg-border">
@@ -374,14 +375,14 @@ function MarketContext() {
           title={
             <>
               {t("titleLead")}{" "}
-              <em className="italic text-muted-foreground">
+              <em className="italic text-[var(--accent-gold-text)]">
                 {t("titleEm")}
               </em>
               .
             </>
           }
           description={t("description")}
-          titleClassName="font-sans text-[clamp(2rem,5vw,4.5rem)] mb-0"
+          titleClassName="font-serif text-[clamp(2rem,5vw,4.5rem)] mb-0"
           descriptionClassName="text-base md:text-lg max-w-2xl mx-auto mt-8 mb-0 max-w-none"
         />
         <ScrollReveal delay={0.2}>
@@ -416,10 +417,10 @@ function FAQ() {
           title={
             <>
               {t("titleLead")}{" "}
-              <em className="italic text-muted-foreground">{t("titleEm")}</em>.
+              <em className="italic text-[var(--accent-gold-text)]">{t("titleEm")}</em>.
             </>
           }
-          titleClassName="font-sans text-3xl md:text-5xl"
+          titleClassName="font-serif text-3xl md:text-5xl"
         />
 
         <StaggerChildren className="divide-y divide-border">
@@ -466,11 +467,11 @@ function Contact() {
           title={
             <>
               {t("titleLead")}{" "}
-              <em className="italic text-muted-foreground">{t("titleEm")}</em>.
+              <em className="italic text-[var(--accent-gold-text)]">{t("titleEm")}</em>.
             </>
           }
           description={t("description")}
-          titleClassName="font-sans text-4xl leading-[0.95] mb-0"
+          titleClassName="font-serif text-4xl leading-[0.95] mb-0"
           descriptionClassName="text-base md:text-lg max-w-lg mx-auto mt-6 max-w-none"
         />
         <ScrollReveal>
@@ -489,6 +490,7 @@ export function TechSquadsPage() {
 
   return (
     <main className="relative">
+      <ScrollProgress />
       <Nav />
       <AnimatedHero
         staticTitle={tHero("staticTitle")}

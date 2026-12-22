@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { useTranslations } from "next-intl";
+import { gsap } from "@/lib/gsap";
 import { clientLogosByIndustry, type LogoCarouselItem } from "@/lib/client-logos-data";
 
 const ALL_LOGOS: LogoCarouselItem[] = clientLogosByIndustry.flatMap((g) => g.logos);
@@ -37,46 +38,23 @@ export function LogoOrbit() {
     if (!section) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    let cleanup: (() => void) | undefined;
-
-    Promise.all([import("gsap"), import("gsap/ScrollTrigger")]).then(
-      ([gsapMod, stMod]) => {
-        const gsap = gsapMod.gsap;
-        const ScrollTrigger = stMod.ScrollTrigger;
-        gsap.registerPlugin(ScrollTrigger);
-
-        const triggers: globalThis.ScrollTrigger[] = [];
-
-        RINGS.forEach((ring) => {
-          const el = section.querySelector(`[data-ring="${ring.id}"]`) as HTMLElement | null;
-          if (!el) return;
-
-          const proxy = { r: 0 };
-          gsap.to(proxy, {
-            r: ring.speed * ring.dir,
-            ease: "none",
-            scrollTrigger: {
-              trigger: section,
-              start: "top bottom",
-              end: "bottom top",
-              scrub: true,
-              onUpdate(self) {
-                triggers.push(self);
-              },
-            },
-            onUpdate() {
-              el.style.transform = `translate(-50%, -50%) rotate(${proxy.r}deg)`;
-            },
-          });
+    const mm = gsap.matchMedia();
+    mm.add("(prefers-reduced-motion: no-preference)", () => {
+      RINGS.forEach((ring) => {
+        const el = section.querySelector(`[data-ring="${ring.id}"]`) as HTMLElement | null;
+        if (!el) return;
+        const proxy = { r: 0 };
+        gsap.to(proxy, {
+          r: ring.speed * ring.dir,
+          ease: "none",
+          scrollTrigger: { trigger: section, start: "top bottom", end: "bottom top", scrub: true },
+          onUpdate() {
+            el.style.transform = `translate(-50%, -50%) rotate(${proxy.r}deg)`;
+          },
         });
-
-        cleanup = () => {
-          ScrollTrigger.getAll().forEach((st) => st.kill());
-        };
-      }
-    );
-
-    return () => cleanup?.();
+      });
+    });
+    return () => mm.revert();
   }, []);
 
   let logoIdx = 0;
